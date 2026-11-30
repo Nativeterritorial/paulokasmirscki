@@ -868,6 +868,9 @@ export default function Home() {
               </div>
 
               <div className="attributes">
+                <figure className="about-foto">
+                  <img src="/paulo-sobre.jpg" alt="Paulo Kasmirscki" loading="lazy" />
+                </figure>
                 <div className="attr">
                   <div className="attr-ico" aria-hidden="true">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -1309,6 +1312,18 @@ export default function Home() {
             <p className="fp-login">
               Já é membro? <a href="/area">Entrar na Área de Membros →</a>
             </p>
+            <a
+              className="fp-contato"
+              href={wa("Olá Paulo! Vi o site e quero conversar sobre o Ecossistema PK.")}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="/paulo-contato.jpg" alt="" loading="lazy" />
+              <span>
+                <small>Prefere conversar antes?</small>
+                <strong>Fale direto comigo →</strong>
+              </span>
+            </a>
           </div>
         </section>
       </main>

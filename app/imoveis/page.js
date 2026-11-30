@@ -60,6 +60,23 @@ export default async function Imoveis() {
 
         <ImoveisAbas imoveis={imoveis} />
 
+        <section className="vt-corretor">
+          <img src="/paulo-corretor.jpg" alt="Paulo Kasmirscki, corretor de imóveis" loading="lazy" />
+          <div className="vt-corretor-txt">
+            <div className="kick">Fale com o corretor</div>
+            <h2>Paulo Kasmirscki</h2>
+            <p>Corretor de Imóveis · CRECI-RS 77988. Eu te acompanho da primeira visita até a assinatura.</p>
+          </div>
+          <a
+            className="btn btn-primary"
+            href={wa("Olá Paulo! Vi a vitrine de imóveis e quero conversar.")}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Conversar no WhatsApp
+          </a>
+        </section>
+
         <section className="vt-sell vt-indique">
           <div>
             <div className="kick">💰 Indique e ganhe</div>

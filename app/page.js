@@ -867,10 +867,11 @@ export default function Home() {
                 </p>
               </div>
 
-              <div className="attributes">
-                <figure className="about-foto">
-                  <img src="/paulo-sobre.jpg" alt="Paulo Kasmirscki" loading="lazy" />
-                </figure>
+              <figure className="about-foto">
+                <img src="/paulo-sobre.jpg" alt="Paulo Kasmirscki" loading="lazy" />
+              </figure>
+            </div>
+            <div className="attributes attributes-row fade-up">
                 <div className="attr">
                   <div className="attr-ico" aria-hidden="true">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -923,7 +924,6 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-            </div>
           </div>
         </section>
 

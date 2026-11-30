@@ -10296,3 +10296,9 @@ body:has(.vt-theme) {
 .fp-contato span { display: flex; flex-direction: column; text-align: left; line-height: 1.3; }
 .fp-contato small { color: #cfdcff; font-size: 0.85rem; }
 .fp-contato strong { font-weight: 600; }
+/* Sobre: texto e foto lado a lado (alinhados no topo), diferenciais em linha abaixo */
+.about-grid { align-items: start; }
+.about-grid .about-foto { margin: 0; }
+.attributes-row { grid-template-columns: repeat(3, 1fr); margin-top: 48px; }
+.attributes-row .attr { align-items: flex-start; }
+@media (max-width: 920px) { .attributes-row { grid-template-columns: 1fr; margin-top: 32px; } }

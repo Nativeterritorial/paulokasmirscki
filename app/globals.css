@@ -9532,7 +9532,7 @@ body:has(.vt-theme) {
   .insta-box .insta-btn { width: 100%; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { .insta-anel::before { animation: none; } }
-.insta-foto { width: 100%; height: 100%; border-radius: 50%; border: 3px solid #0b1440; background: #3b5bd6 url(/paulo-premium.jpg) 54% 14% / 200% auto no-repeat; }
+.insta-foto { width: 100%; height: 100%; border-radius: 50%; border: 3px solid #0b1440; background: #3b5bd6 url(/paulo-avatar.jpg) center / cover no-repeat; }
 
 /* ===== Imóveis: abas por tipo e empreendimentos que o Paulo vende ===== */
 .im-abas { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 34px; }

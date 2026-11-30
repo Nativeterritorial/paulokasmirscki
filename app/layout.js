@@ -40,7 +40,7 @@ const JSON_LD = {
         "Conector de um ecossistema de negócios — une pessoas e marcas de diferentes segmentos, gerando indicações, parcerias e oportunidades.",
       url: "https://www.paulokasmirscki.com.br",
       sameAs: ["https://instagram.com/paulokasmirscki"],
-      image: "https://www.paulokasmirscki.com.br/paulo-premium.jpg",
+      image: "https://www.paulokasmirscki.com.br/paulo-capa.jpg",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Veranópolis",

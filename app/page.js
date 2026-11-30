@@ -808,7 +808,7 @@ export default function Home() {
               </a>
               <div className="hero-photo-frame">
                 <img
-                  src="/paulo-premium.jpg"
+                  src="/paulo-capa.jpg"
                   alt="Paulo Kasmirscki"
                   className="hero-photo-img"
                 />

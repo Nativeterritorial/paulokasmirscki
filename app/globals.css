@@ -10302,3 +10302,8 @@ body:has(.vt-theme) {
 .attributes-row { grid-template-columns: repeat(3, 1fr); margin-top: 48px; }
 .attributes-row .attr { align-items: flex-start; }
 @media (max-width: 920px) { .attributes-row { grid-template-columns: 1fr; margin-top: 32px; } }
+/* "Fale direto comigo" maior */
+.fp-contato { gap: 18px; margin-top: 30px; padding: 12px 30px 12px 12px; }
+.fp-contato img { width: 84px; height: 84px; border-width: 3px; }
+.fp-contato small { font-size: 1rem; }
+.fp-contato strong { font-size: 1.35rem; }

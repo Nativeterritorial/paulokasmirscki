@@ -32,7 +32,7 @@ const SERVICOS = {
 
 // sugestões do concierge, cada uma com o ícone do segmento mais próximo
 const SUGESTOES = [
-  ["Preciso de um site pro meu negócio", "Marketing & Digital"],
+  ["Procuro um lugar para fazer um evento", "Turismo & Hotelaria"],
   ["Procuro um contador", "Contabilidade"],
   ["Quero comprar ou vender um imóvel", "Imóveis & Construção"],
   ["Preciso de material gráfico", "Mídia & Comunicação"],
